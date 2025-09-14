@@ -1,0 +1,1 @@
+Configura la escena en Unity con colisiones: personaje con Rigidbody2D + Collider, paredes con BoxCollider2D y tag 'Pared'.
